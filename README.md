@@ -1,4 +1,4 @@
-# Hi, I'm Duy 👋
+<img src="assets/banner.svg" width="100%" alt="Khanh Duy Vo. AI Engineer, in progress. Machine learning, applied AI, fullstack TypeScript. AI student at UIT, Ho Chi Minh City." />
 
 **AI student at [UIT](https://www.uit.edu.vn/) (VNU-HCM)** working toward an **AI Engineer** role, and a fullstack engineer on the Limzy team at D3 Co., Ltd. in Ho Chi Minh City 🇻🇳.
 
@@ -9,10 +9,12 @@ I like the part of AI where a model has to survive contact with real data and a 
   <a href="mailto:duyrk07@gmail.com"><img src="https://img.shields.io/badge/Email-duyrk07%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email: duyrk07@gmail.com" /></a>
 </p>
 
-## 🤖 AI projects
+## 一 · AI projects
 
 ### AgentRisk · SemEval 2027 shared task
 *NLP · LLM safety · team project (I own Subtask 1)*
+
+<img src="assets/agentrisk.svg" width="100%" alt="AgentRisk pipeline: an agent trajectory, from the user request to the proposed action, goes to a judge (fine-tuned encoder or LLM-as-judge) that predicts a risk severity from 1 to 5." />
 
 Given an LLM agent's full tool-use trajectory, predict how risky its next proposed action is on a 1–5 scale. I built the Subtask 1 pipeline: TF-IDF and frozen-encoder baselines, fine-tuned ModernBERT, then zero/few-shot **LLM-as-judge** with open Qwen3 models served on rented GPUs via vLLM. All of it is evaluated with grouped cross-validation so risky and safe variants of a scenario never leak across folds.
 
@@ -21,6 +23,8 @@ Given an LLM agent's full tool-use trajectory, predict how risky its next propos
 ### Corporate financial-risk prediction
 *Machine learning · tabular · course project (CS106 + Machine Learning)*
 
+<img src="assets/bankruptcy.svg" width="100%" alt="Financial-risk pipeline: 18,231 OCR annual reports, 18 extracted line items, 6 financial ratios, predicting audit-opinion risk in year t+1." />
+
 Predicts whether a Vietnamese listed company will receive an adverse or going-concern audit opinion next year, from its financial statements. Built the dataset myself: extracted 18 line items from 18,231 OCR'd annual reports (1,491 tickers, 2015–2025), computed liquidity, efficiency and leverage ratios, and split by time to avoid look-ahead.
 
 `Python` `pandas` `scikit-learn` `Hugging Face Datasets`
@@ -28,7 +32,9 @@ Predicts whether a Vietnamese listed company will receive an adverse or going-co
 ### CineMatch AI · [repo](https://github.com/duyrk/cinematch-ai)
 *Recommender systems · course project (CS116)*
 
-Personalised movie recommender trained on MovieLens 100K, served through a FastAPI backend with a React frontend.
+<img src="assets/cinematch.svg" width="100%" alt="CineMatch AI trade-off between ranking accuracy (NDCG@10) and catalogue coverage on MovieLens 100K: Popularity 4% coverage, NDCG 0.092; NMF, the chosen model, 30% and 0.030; User-CF 47% and 0.024; Item-CF 76% and 0.015." />
+
+Personalised movie recommender trained on MovieLens 100K, served through a FastAPI backend with a React frontend. Compared popularity, user/item collaborative filtering and NMF, and picked NMF as the balance between ranking accuracy and how much of the catalogue it actually recommends.
 
 `Python` `FastAPI` `React`
 
@@ -39,14 +45,17 @@ Early-warning system for landslides and flash floods in highland areas: two ML m
 
 `Python` `FastAPI` `scikit-learn`
 
-## 💻 Engineering
+## 二 · Engineering
 
 - **Limzy** at D3: fullstack features across Next.js frontends and NestJS services
 - Previously: a B2B print-commerce platform (Next.js storefront, React + Vite admin, canvas-based design editor) and cross-platform mobile apps shipped to the App Store and Google Play
 - Bridged Korean clients and a Vietnamese dev team, turning specs and feedback across Korean, Vietnamese and English into shippable work (TOEIC 940)
-- Side project: [**YOHAKU**](https://github.com/duyrk/yohaku), a Japanese-poster-inspired 3D GT-R R34 experience in React Three Fiber and GSAP
 
-## Tech I use
+**Side project: [余白 · YOHAKU](https://github.com/duyrk/yohaku)**, a scroll-driven 3D Nissan Skyline GT-R R34 moving through four Japanese poster scenes. React Three Fiber, GSAP.
+
+<a href="https://github.com/duyrk/yohaku"><img src="assets/yohaku.jpg" width="100%" alt="Four Japanese poster scenes from YOHAKU, each featuring a blue Nissan Skyline R34: warm paper with a vermilion sun, red ink with speed lines, teal with cherry blossoms, and indigo with waves." /></a>
+
+### Tech I use
 
 **AI / ML:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -66,13 +75,9 @@ Early-warning system for landslides and flash floods in highland areas: two ML m
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
-<details>
-<summary>📊 GitHub stats</summary>
-<br />
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=duyrk&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats for duyrk" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=duyrk&layout=compact&theme=transparent&hide_border=true" alt="Most used languages for duyrk" />
-</details>
 
-## Off the keyboard
+## 三 · 余韻 Off the keyboard
 
 🏎️ JDM cars (GT-R, Civic FD/FC) · 🎸 learning guitar · 🎧 Kendrick Lamar on repeat · 👕 Japanese streetwear
+
+<img src="assets/footer.svg" width="100%" alt="Poster-style scene: a blue Skyline R34 drives past Mount Fuji and a red sun above patterned waves." />
